@@ -35,7 +35,8 @@ public class GeoHashV3UDF extends UDF {
     }
 
     public static void main(String[] args) {
-        System.out.println(new GeoHashUDF().evaluate(39.971321, 116.490295));
-        System.out.println(new GeoHashUDF().evaluate(39.971321, 116.490295, 9));
+        System.out.println(new GeoHashV3UDF().evaluate(39.971321, 116.490295));
+        System.out.println(new GeoHashV3UDF().evaluate(39.971321, 116.490295, 9));
+        System.out.println(new GeoHashV3UDF().evaluate(108.616978, 116.490295, 9));
     }
 }
