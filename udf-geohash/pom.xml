@@ -27,6 +27,8 @@
             <groupId>org.apache.hive</groupId>
             <artifactId>hive-exec</artifactId>
             <version>4.0.1</version>
+            <!-- Hive 运行环境自带 hive-exec，编译期依赖即可，避免被打进 UDF jar 导致体积膨胀 -->
+            <!--<scope>provided</scope>-->
         </dependency>
         <dependency>
             <groupId>com.belerweb</groupId>
